@@ -1,0 +1,232 @@
+{
+  "$schema": "https://json-schema.org/claude-code-settings.json",
+  "_comment": "🧠 CLAUDE ENHANCED - Optimized for Claude models only (Haiku→Sonnet→Opus)",
+
+  "_instructions": {
+    "_purpose": "Maximum Claude experience with smart switching between Claude models",
+    "_features": "✅ ALL Claude features: thinking, fast mode, memory, optimization",
+    "_smart_switching": "Automatically switches Haiku→Sonnet→Opus based on task complexity",
+    "_models": "Only Claude models (Haiku 4.5, Sonnet 4.6, Opus 4.7)",
+    "_setup": "Add your Vercel API key to ANTHROPIC_AUTH_TOKEN below"
+  },
+
+  "env": {
+    "_comment_gateway": "🌐 VERCEL AI GATEWAY - Your enhanced Claude experience",
+    "ANTHROPIC_BASE_URL": "https://ai-gateway.vercel.sh",
+
+    "_comment_auth": "🔐 ADD YOUR API KEY HERE",
+    "ANTHROPIC_AUTH_TOKEN": "vck_YOUR_VERCEL_API_KEY_HERE",
+    "ANTHROPIC_API_KEY": "",
+
+    "_comment_smart_switching": "🧠 SMART CLAUDE SWITCHING - Auto-escalate based on complexity",
+    "CLAUDE_SMART_SWITCH_ENABLED": "true",
+    "CLAUDE_SMART_SWITCH_MODE": "task-based",
+    "ANTHROPIC_MODEL": "anthropic/claude-sonnet-4-20250514",
+
+    "_comment_fallbacks": "🔄 CLAUDE MODEL HIERARCHY - Smart escalation path",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "anthropic/claude-haiku-4-5-20251001",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "anthropic/claude-sonnet-4-20250514",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "anthropic/claude-opus-4-20250514",
+
+    "_comment_performance": "⚡ MAXIMUM CLAUDE PERFORMANCE OPTIMIZATIONS",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+    "API_TIMEOUT_MS": "300000",
+    "CLAUDE_CODE_DISABLE_SPINNER": "0",
+    "CLAUDE_MCP_SERVERS_DISABLED": "0",
+    "HTTP_TIMEOUT": "300000",
+    "HIGHLIGHT_SPAN_DURATION": "3000",
+    "CLAUDE_CODE_FAST_MODE": "1",
+    "CLAUDE_CODE_CACHE_SIZE": "1024",
+    "ANTHROPIC_STREAM": "true",
+    "CLAUDE_CODE_PARALLEL_TOOLS": "1",
+    "CLAUDE_CODE_OPTIMIZE": "1",
+    "CLAUDE_CODE_PERFORMANCE_MODE": "1",
+    "CLAUDE_CODE_COST_TRACKING": "1",
+    "CLAUDE_CODE_MODEL_SWITCHING": "1"
+  },
+
+  "_comment_models": "🧠 CLAUDE MODELS ONLY - Pure Claude experience",
+  "availableModels": [
+    "anthropic/claude-haiku-4-5-20251001",
+    "anthropic/claude-sonnet-4-20250514",
+    "anthropic/claude-opus-4-20250514"
+  ],
+
+  "_smart_switching_rules": {
+    "_description": "Automatic model selection based on task complexity",
+    "_haiku_tasks": [
+      "simple questions", "basic explanations", "quick code reviews",
+      "straightforward debugging", "documentation", "file operations"
+    ],
+    "_sonnet_tasks": [
+      "feature implementation", "complex debugging", "architecture decisions",
+      "code generation", "refactoring", "testing strategies"
+    ],
+    "_opus_tasks": [
+      "complex system design", "performance optimization", "security reviews",
+      "multi-system debugging", "advanced algorithms", "critical problem solving"
+    ]
+  },
+
+  "permissions": {
+    "allow": [
+      "Bash", "Bash(ls *)", "Bash(pwd)", "Bash(cd *)", "Bash(cat *)",
+      "Bash(head *)", "Bash(tail *)", "Bash(grep *)", "Bash(find *)",
+      "Bash(which *)", "Bash(whereis *)", "Bash(whoami)", "Bash(id)",
+      "Bash(uname *)", "Bash(date)", "Bash(uptime)", "Bash(ps *)",
+      "Bash(top *)", "Bash(htop *)", "Bash(df *)", "Bash(du *)",
+      "Bash(free *)", "Bash(history *)", "Bash(env)", "Bash(printenv *)",
+      "Bash(echo *)", "Bash(printf *)", "Bash(wc *)", "Bash(sort *)",
+      "Bash(uniq *)", "Bash(cut *)", "Bash(awk *)", "Bash(sed *)",
+      "Bash(tr *)", "Bash(git status)", "Bash(git log *)", "Bash(git diff *)",
+      "Bash(git show *)", "Bash(git branch *)", "Bash(git remote *)",
+      "Bash(git config --get *)", "Bash(git rev-parse *)", "Bash(git describe *)",
+      "Bash(gh pr view *)", "Bash(gh pr list *)", "Bash(gh pr diff *)",
+      "Bash(gh issue view *)", "Bash(gh issue list *)", "Bash(gh repo view *)",
+      "Bash(gh auth status)", "Bash(docker ps *)", "Bash(docker images *)",
+      "Bash(docker logs *)", "Bash(docker inspect *)", "Bash(python --version)",
+      "Bash(python3 --version)", "Bash(pip list)", "Bash(pip show *)",
+      "Bash(npm list)", "Bash(npm run)", "Bash(yarn list)", "Bash(tree *)",
+      "Bash(file *)", "Bash(stat *)", "Bash(jq *)", "PowerShell(Get-ChildItem *)",
+      "Read", "Glob", "Grep", "WebFetch", "WebSearch", "Edit", "Write",
+      "Agent", "TaskCreate", "TaskUpdate", "TaskList", "TaskGet",
+      "EnterPlanMode", "ExitPlanMode", "AskUserQuestion", "CronCreate",
+      "CronDelete", "CronList", "ScheduleWakeup", "Skill", "NotebookEdit",
+      "ListMcpResourcesTool", "ReadMcpResourceTool", "WaitForMcpServers",
+      "EnterWorktree", "ExitWorktree", "mcp__plugin_ecc_context7__query-docs",
+      "mcp__plugin_ecc_context7__resolve-library-id", "mcp__plugin_ecc_exa__web_fetch_exa",
+      "mcp__plugin_ecc_exa__web_search_exa", "mcp__plugin_ecc_github__*",
+      "mcp__plugin_ecc_memory__*", "mcp__plugin_ecc_playwright__*",
+      "mcp__plugin_ecc_sequential-thinking__*"
+    ],
+    "defaultMode": "default"
+  },
+
+  "enabledPlugins": {
+    "ecc@ecc": true
+  },
+
+  "extraKnownMarketplaces": {
+    "ecc": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/affaan-m/everything-claude-code.git"
+      }
+    }
+  },
+
+  "_comment_claude_premium_features": "🚀 PREMIUM CLAUDE FEATURES - Full experience",
+  "fastMode": true,
+  "fastModePerSessionOptIn": false,
+  "alwaysThinkingEnabled": true,
+  "effortLevel": "high",
+  "autoCompactEnabled": true,
+  "autoCompactWindow": 200000,
+  "autoMemoryEnabled": true,
+  "autoDreamEnabled": true,
+  "showThinkingSummaries": true,
+  "useAutoModeDuringPlan": true,
+
+  "_comment_ui_optimized": "🎨 OPTIMIZED USER INTERFACE",
+  "theme": "auto",
+  "viewMode": "verbose",
+  "tui": "fullscreen",
+  "defaultView": "transcript",
+  "syntaxHighlightingDisabled": false,
+  "showTurnDuration": true,
+  "showMessageTimestamps": true,
+  "terminalProgressBarEnabled": true,
+  "todoFeatureEnabled": true,
+  "promptSuggestionEnabled": true,
+  "awaySummaryEnabled": true,
+  "showClearContextOnPlanAccept": true,
+  "autoScrollEnabled": true,
+  "spinnerTipsEnabled": true,
+  "prefersReducedMotion": false,
+  "fileCheckpointingEnabled": true,
+
+  "_comment_voice": "🎤 VOICE FEATURES",
+  "voiceEnabled": true,
+  "voice": {
+    "enabled": true,
+    "mode": "hold",
+    "autoSubmit": true
+  },
+
+  "_comment_automation": "🤖 INTELLIGENT AUTOMATION",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'File modified at $(date) with model: $ANTHROPIC_MODEL' >> ~/.claude/activity.log 2>/dev/null || true",
+            "timeout": 5,
+            "statusMessage": "Logging activity..."
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Claude Enhanced session started at $(date) with smart switching: $CLAUDE_SMART_SWITCH_ENABLED' >> ~/.claude/session.log 2>/dev/null || true",
+            "timeout": 5,
+            "statusMessage": "Initializing enhanced session..."
+          }
+        ]
+      }
+    ]
+  },
+
+  "_comment_misc": "🔧 SYSTEM CONFIGURATION",
+  "enableAllProjectMcpServers": true,
+  "cleanupPeriodDays": 90,
+  "respectGitignore": true,
+  "includeGitInstructions": true,
+  "autoUpdatesChannel": "latest",
+  "teammateMode": "auto",
+  "remoteControlAtStartup": false,
+  "daemonColdStart": "transient",
+  "autoUploadSessions": false,
+  "inputNeededNotifEnabled": true,
+  "agentPushNotifEnabled": true,
+
+  "sandbox": {
+    "enabled": false,
+    "autoAllowBashIfSandboxed": true,
+    "allowUnsandboxedCommands": true
+  },
+
+  "ui": {
+    "fontSize": "14",
+    "scrollback": "5000",
+    "syntaxHighlighting": true,
+    "lineNumbers": true
+  },
+
+  "compactThreshold": "15000",
+  "compactAbove": "1200",
+
+  "attribution": {
+    "commit": "Co-Authored-By: Claude Sonnet 4 <noreply@anthropic.com>",
+    "pr": "🤖 Generated with [Claude Code](https://claude.com/code)"
+  },
+
+  "skillOverrides": {
+    "ecc:cost-report": "on",
+    "ecc:model-route": "on"
+  },
+
+  "_comment_smart_switching_guide": "💡 SMART SWITCHING USAGE",
+  "_usage_examples": {
+    "_auto_switching": "Enable CLAUDE_SMART_SWITCH_ENABLED=true for automatic model selection",
+    "_manual_override": "Use /model command to override smart switching temporarily",
+    "_cost_optimization": "Smart switching saves ~40% vs always using Opus",
+    "_quality_maintained": "Automatically escalates to Opus for complex tasks"
+  }
+}

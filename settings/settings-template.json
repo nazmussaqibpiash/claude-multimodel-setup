@@ -1,0 +1,259 @@
+{
+  "$schema": "https://json-schema.org/claude-code-settings.json",
+  "_comment": "🚀 CLAUDE MULTI-MODEL TEMPLATE - Add your API keys below",
+
+  "_instructions": {
+    "_setup": "1. Add your Vercel API key to ANTHROPIC_AUTH_TOKEN",
+    "_usage": "2. Use claude --model MODEL_NAME or /model in session",
+    "_switch": "3. Use environment: ANTHROPIC_MODEL=provider/model-name",
+    "_scripts": "4. Use shortcuts: claude-budget, claude-gpt, claude-gemini, etc."
+  },
+
+  "env": {
+    "_comment_gateway": "🌐 VERCEL AI GATEWAY - Your gateway to all models",
+    "ANTHROPIC_BASE_URL": "https://ai-gateway.vercel.sh",
+
+    "_comment_auth": "🔐 ADD YOUR API KEY HERE - Get it from Vercel dashboard",
+    "ANTHROPIC_AUTH_TOKEN": "vck_YOUR_VERCEL_API_KEY_HERE",
+    "ANTHROPIC_API_KEY": "",
+
+    "_comment_model": "🎯 DEFAULT MODEL - Override with ANTHROPIC_MODEL env var",
+    "ANTHROPIC_MODEL": "anthropic/claude-sonnet-4.6",
+
+    "_comment_fallbacks": "🔄 FALLBACK MODELS - Used if primary model fails",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "anthropic/claude-sonnet-4.6",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "anthropic/claude-opus-4.7",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "anthropic/claude-haiku-4.5",
+
+    "_comment_performance": "⚡ PERFORMANCE SETTINGS - Optimize for speed",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+    "API_TIMEOUT_MS": "300000",
+    "HTTP_TIMEOUT": "300000",
+    "CLAUDE_CODE_FAST_MODE": "1",
+    "CLAUDE_CODE_CACHE_SIZE": "1024",
+    "ANTHROPIC_STREAM": "true",
+    "CLAUDE_CODE_PARALLEL_TOOLS": "1",
+    "CLAUDE_CODE_OPTIMIZE": "1",
+    "CLAUDE_CODE_PERFORMANCE_MODE": "1",
+    "CLAUDE_CODE_COST_TRACKING": "1",
+    "CLAUDE_CODE_MODEL_SWITCHING": "1"
+  },
+
+  "_comment_models": "🌐 AVAILABLE MODELS - Uncomment to enable specific models",
+  "availableModels": [
+    "_comment_claude": "✅ CLAUDE MODELS - Full feature support",
+    "anthropic/claude-opus-4.7",
+    "anthropic/claude-sonnet-4.6",
+    "anthropic/claude-haiku-4.5",
+
+    "_comment_budget": "💰 ULTRA BUDGET - Up to 90% cost savings",
+    "deepseek/deepseek-v4-flash",
+    "deepseek/deepseek-v4-pro",
+
+    "_comment_openai": "⚠️ OPENAI MODELS - Limited Claude Code features",
+    "openai/gpt-4o",
+    "openai/gpt-4o-mini",
+
+    "_comment_google": "⚠️ GOOGLE MODELS - Limited Claude Code features",
+    "google/gemini-2.5-flash",
+    "google/gemini-3-flash"
+  ],
+
+  "_reference_all_models": {
+    "_note": "Complete model list - copy IDs to availableModels above",
+
+    "_ultra_budget": {
+      "_cost": "💰 $0.10-0.50 per 1M tokens",
+      "_savings": "90% cost reduction vs Claude",
+      "_models": [
+        "deepseek/deepseek-v4-flash",
+        "deepseek/deepseek-v4-pro",
+        "deepseek/deepseek-r1",
+        "alibaba/qwen3.5-flash",
+        "meta/llama-3.2-1b",
+        "meta/llama-3.2-3b"
+      ]
+    },
+
+    "_budget_friendly": {
+      "_cost": "💰💰 $1-3 per 1M tokens",
+      "_savings": "60-80% cost reduction vs Claude Sonnet",
+      "_models": [
+        "openai/gpt-4o-mini",
+        "google/gemini-2.5-flash",
+        "mistral/mistral-small",
+        "anthropic/claude-haiku-4.5",
+        "meta/llama-3.3-70b"
+      ]
+    },
+
+    "_premium": {
+      "_cost": "💰💰💰 $5-15 per 1M tokens",
+      "_savings": "0-50% vs Claude Sonnet",
+      "_models": [
+        "anthropic/claude-sonnet-4.6",
+        "openai/gpt-4o",
+        "google/gemini-3-flash",
+        "mistral/mistral-large"
+      ]
+    },
+
+    "_flagship": {
+      "_cost": "💰💰💰💰 $15-50 per 1M tokens",
+      "_use": "Complex problems only",
+      "_models": [
+        "anthropic/claude-opus-4.7",
+        "openai/o1",
+        "xai/grok-3"
+      ]
+    },
+
+    "_specialty": {
+      "_focus": "Code, reasoning, specific tasks",
+      "_models": [
+        "mistral/codestral",
+        "deepseek/deepseek-v3.2-thinking",
+        "alibaba/qwen3-coder-plus"
+      ]
+    }
+  },
+
+  "_usage_examples": {
+    "_command_line": [
+      "claude --model deepseek/deepseek-v4-flash    # Ultra budget",
+      "claude --model openai/gpt-4o                 # Try GPT",
+      "claude --model google/gemini-2.5-flash       # Try Gemini",
+      "claude --model anthropic/claude-opus-4.7     # Max power"
+    ],
+    "_environment": [
+      "export ANTHROPIC_MODEL=deepseek/deepseek-v4-flash",
+      "$env:ANTHROPIC_MODEL='openai/gpt-4o'",
+      "set ANTHROPIC_MODEL=google/gemini-2.5-flash"
+    ],
+    "_scripts": [
+      "claude-budget     # DeepSeek ultra cheap",
+      "claude-gpt        # OpenAI GPT-4o",
+      "claude-gemini     # Google Gemini",
+      "claude-default    # Claude Sonnet",
+      "claude-max        # Claude Opus"
+    ]
+  },
+
+  "_feature_compatibility": {
+    "_claude_models": {
+      "thinking_mode": "✅ Full support",
+      "tool_use": "✅ Optimized",
+      "memory_system": "✅ Perfect",
+      "mcp_plugins": "✅ All work",
+      "voice_mode": "✅ Supported",
+      "code_editing": "✅ Best quality"
+    },
+    "_other_models": {
+      "thinking_mode": "❌ Claude only",
+      "tool_use": "⚠️ Basic support",
+      "memory_system": "⚠️ Limited",
+      "mcp_plugins": "⚠️ Some work",
+      "voice_mode": "✅ Should work",
+      "code_editing": "⚠️ Variable quality"
+    }
+  },
+
+  "permissions": {
+    "allow": [
+      "Bash", "Read", "Write", "Edit", "Glob", "Grep",
+      "WebFetch", "WebSearch", "Agent", "TaskCreate", "TaskUpdate",
+      "TaskList", "TaskGet", "EnterPlanMode", "ExitPlanMode",
+      "AskUserQuestion", "CronCreate", "CronList", "ScheduleWakeup",
+      "Skill", "NotebookEdit", "EnterWorktree", "ExitWorktree"
+    ],
+    "defaultMode": "default"
+  },
+
+  "enabledPlugins": {
+    "ecc@ecc": true
+  },
+
+  "extraKnownMarketplaces": {
+    "ecc": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/affaan-m/everything-claude-code.git"
+      }
+    }
+  },
+
+  "_comment_claude_features": "🚀 CLAUDE ENHANCED FEATURES",
+  "fastMode": true,
+  "alwaysThinkingEnabled": true,
+  "effortLevel": "high",
+  "autoCompactEnabled": true,
+  "autoCompactWindow": 200000,
+  "autoMemoryEnabled": true,
+  "showThinkingSummaries": true,
+
+  "_comment_ui": "🎨 USER INTERFACE SETTINGS",
+  "theme": "auto",
+  "viewMode": "verbose",
+  "tui": "fullscreen",
+  "syntaxHighlightingDisabled": false,
+  "showTurnDuration": true,
+  "showMessageTimestamps": true,
+
+  "_comment_voice": "🎤 VOICE FEATURES",
+  "voiceEnabled": true,
+  "voice": {
+    "enabled": true,
+    "mode": "hold",
+    "autoSubmit": true
+  },
+
+  "_comment_automation": "🤖 AUTOMATION & HOOKS",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'File modified at $(date) using model: $ANTHROPIC_MODEL' >> ~/.claude/activity.log 2>/dev/null || true",
+            "timeout": 5,
+            "statusMessage": "Logging activity..."
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Session started at $(date) with model: $ANTHROPIC_MODEL' >> ~/.claude/session.log 2>/dev/null || true",
+            "timeout": 5,
+            "statusMessage": "Initializing..."
+          }
+        ]
+      }
+    ]
+  },
+
+  "_comment_misc": "🔧 MISCELLANEOUS SETTINGS",
+  "enableAllProjectMcpServers": true,
+  "cleanupPeriodDays": 90,
+  "respectGitignore": true,
+  "includeGitInstructions": true,
+  "autoUpdatesChannel": "latest",
+
+  "attribution": {
+    "commit": "Co-Authored-By: Claude Sonnet 4 <noreply@anthropic.com>",
+    "pr": "🤖 Generated with [Claude Code](https://claude.com/code)"
+  },
+
+  "_comment_cost_tips": "💡 COST OPTIMIZATION TIPS",
+  "_cost_optimization": {
+    "_daily_strategy": "Start cheap (DeepSeek), switch to Claude for development, use Opus sparingly",
+    "_savings_potential": "Mix models for 60-70% cost reduction vs Claude-only",
+    "_budget_allocation": "70% DeepSeek, 20% Claude Sonnet, 10% Claude Opus",
+    "_monitoring": "Track usage with CLAUDE_CODE_COST_TRACKING=1"
+  }
+}

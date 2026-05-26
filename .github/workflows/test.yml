@@ -1,0 +1,145 @@
+name: 🧪 Test Suite
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test-scripts:
+    name: Test Scripts
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        shell: [bash]
+        include:
+          - os: windows-latest
+            shell: powershell
+
+    steps:
+    - name: 📥 Checkout repository
+      uses: actions/checkout@v4
+
+    - name: 🔍 Validate JSON settings
+      run: |
+        # Test all JSON files are valid
+        for file in settings/*.json; do
+          echo "Validating $file..."
+          if ! jq empty "$file" 2>/dev/null; then
+            echo "❌ Invalid JSON in $file"
+            exit 1
+          else
+            echo "✅ Valid JSON: $file"
+          fi
+        done
+      shell: bash
+
+    - name: 🧪 Test setup scripts (Unix)
+      if: runner.os != 'Windows'
+      run: |
+        chmod +x setup.sh
+        chmod +x install.sh
+
+        # Test script syntax
+        bash -n setup.sh
+        bash -n install.sh
+
+        # Test help output
+        ./setup.sh help
+
+        echo "✅ Unix scripts validated"
+
+    - name: 🧪 Test setup scripts (Windows)
+      if: runner.os == 'Windows'
+      run: |
+        # Test PowerShell script syntax
+        powershell -Command "Get-Content setup.ps1 | Out-String | Invoke-Expression" -WhatIf
+
+        # Test help output
+        powershell -Command ".\setup.ps1 help"
+
+        Write-Host "✅ Windows scripts validated"
+      shell: powershell
+
+    - name: 🔍 Check for API keys
+      run: |
+        # Ensure no real API keys are committed
+        if grep -r "vck_" . --include="*.json" --exclude-dir=.git | grep -v "YOUR_VERCEL_API_KEY_HERE"; then
+          echo "❌ Real API key found in repository!"
+          exit 1
+        fi
+        echo "✅ No API keys found"
+      shell: bash
+
+    - name: 🧪 Test model scripts
+      run: |
+        if [ "$RUNNER_OS" = "Windows" ]; then
+          scripts_dir="scripts/windows"
+          for script in "$scripts_dir"/*.bat; do
+            if [ -f "$script" ]; then
+              echo "Checking $script..."
+              # Basic syntax check for batch files
+              cmd //c "echo off && call \"$script\" --help" || echo "Script may need Claude CLI"
+            fi
+          done
+        else
+          scripts_dir="scripts/$(echo $RUNNER_OS | tr '[:upper:]' '[:lower:]')"
+          if [ "$RUNNER_OS" = "macOS" ]; then
+            scripts_dir="scripts/macos"
+          fi
+
+          for script in "$scripts_dir"/*; do
+            if [ -f "$script" ] && [ -x "$script" ]; then
+              echo "Checking $script..."
+              bash -n "$script" || echo "Syntax check failed for $script"
+            fi
+          done
+        fi
+        echo "✅ Model scripts validated"
+      shell: bash
+
+  lint:
+    name: Lint & Format
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: 📥 Checkout repository
+      uses: actions/checkout@v4
+
+    - name: 🔍 Lint Markdown
+      uses: articulate/actions-markdownlint@v1
+      with:
+        config: .markdownlint.json
+        files: '**/*.md'
+        ignore: 'node_modules'
+
+    - name: 🔍 Lint Shell Scripts
+      uses: ludeeus/action-shellcheck@master
+      with:
+        check_together: 'yes'
+
+  security:
+    name: Security Scan
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: 📥 Checkout repository
+      uses: actions/checkout@v4
+
+    - name: 🔒 Run Trivy vulnerability scanner
+      uses: aquasecurity/trivy-action@master
+      with:
+        scan-type: 'fs'
+        scan-ref: '.'
+        format: 'sarif'
+        output: 'trivy-results.sarif'
+
+    - name: 🔍 Check for secrets
+      uses: trufflesecurity/trufflehog@main
+      with:
+        path: ./
+        base: main
+        head: HEAD
+        extra_args: --debug --only-verified

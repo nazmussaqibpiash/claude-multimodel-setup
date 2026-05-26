@@ -1,0 +1,27 @@
+# Git Push Commands - Run these in Git Bash or Terminal
+
+# 1. Initialize git repository (if not already done)
+cd C:\Users\Piash\claude-multimodel-setup
+git init
+
+# 2. Add all files
+git add .
+
+# 3. Create initial commit
+git commit -m "🎉 Initial commit: Claude Multi-Model Setup v1.0.0
+
+- Two optimized configurations (Claude Enhanced & Multi-Model)
+- Smart switching with cost optimization
+- Cross-platform support (Windows, macOS, Linux)
+- Interactive setup wizard
+- Comprehensive documentation
+- Save up to 90% on AI costs!"
+
+# 4. Add remote origin
+git remote add origin https://github.com/nazmussaqibpiash/claude-multimodel-setup.git
+
+# 5. Push to main branch
+git branch -M main
+git push -u origin main
+
+# Note: You'll need to authenticate with your GitHub credentials or use the personal access token we generated

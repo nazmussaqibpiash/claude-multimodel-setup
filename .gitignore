@@ -1,0 +1,77 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# API Keys and Secrets
+*.key
+*.pem
+.env
+.env.local
+secrets.json
+settings-local.json
+settings-personal.json
+**/settings-backup*.json
+
+# Log Files
+*.log
+logs/
+*.claude/activity.log
+*.claude/session.log
+
+# Temporary Files
+*.tmp
+*.temp
+*.cache
+tmp/
+temp/
+cache/
+
+# Build and Distribution
+dist/
+build/
+*.tar.gz
+*.zip
+
+# Node (if adding npm packages later)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Python (if adding Python tools)
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.Python
+
+# Test Coverage
+coverage/
+.coverage
+*.lcov
+
+# OS-specific
+.directory
+.Spotlight-V100
+.Trashes
+.VolumeIcon.icns
+._*
+
+# Backup Files
+*.bak
+*.backup
+*~
+
+# Custom
+.claude/personal/
+.claude/work/
+test-output/

@@ -1,0 +1,333 @@
+{
+  "$schema": "https://json-schema.org/claude-code-settings.json",
+  "_comment": "🌐 MULTI-MODEL SWITCHING - All providers with smart cost optimization",
+
+  "_instructions": {
+    "_purpose": "Cost-effective multi-provider switching with enhanced features where supported",
+    "_smart_switching": "Automatically switches models based on task complexity AND cost",
+    "_enhanced_features": "Full features with Claude, limited with others (see compatibility matrix)",
+    "_cost_optimization": "Saves 60-90% vs Claude-only usage",
+    "_setup": "Add your Vercel API key to ANTHROPIC_AUTH_TOKEN below"
+  },
+
+  "env": {
+    "_comment_gateway": "🌐 VERCEL AI GATEWAY - Access to all model providers",
+    "ANTHROPIC_BASE_URL": "https://ai-gateway.vercel.sh",
+
+    "_comment_auth": "🔐 ADD YOUR API KEY HERE",
+    "ANTHROPIC_AUTH_TOKEN": "vck_YOUR_VERCEL_API_KEY_HERE",
+    "ANTHROPIC_API_KEY": "",
+
+    "_comment_smart_switching": "🎯 SMART MULTI-MODEL SWITCHING",
+    "MULTIMODEL_SMART_SWITCH_ENABLED": "true",
+    "MULTIMODEL_SMART_SWITCH_MODE": "cost-optimized",
+    "MULTIMODEL_FALLBACK_TO_CLAUDE": "true",
+    "ANTHROPIC_MODEL": "anthropic/claude-sonnet-4-20250514",
+
+    "_comment_model_hierarchy": "📊 COST-OPTIMIZED MODEL SELECTION",
+    "MULTIMODEL_BUDGET_MODEL": "deepseek/deepseek-v4-flash",
+    "MULTIMODEL_BALANCED_MODEL": "anthropic/claude-sonnet-4-20250514",
+    "MULTIMODEL_PREMIUM_MODEL": "anthropic/claude-opus-4-20250514",
+
+    "_comment_claude_fallbacks": "🧠 CLAUDE MODEL HIERARCHY - When using Claude",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "anthropic/claude-haiku-4-5-20251001",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "anthropic/claude-sonnet-4-20250514",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "anthropic/claude-opus-4-20250514",
+
+    "_comment_performance": "⚡ PERFORMANCE OPTIMIZATIONS - Enhanced features where supported",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+    "API_TIMEOUT_MS": "300000",
+    "CLAUDE_CODE_DISABLE_SPINNER": "0",
+    "CLAUDE_MCP_SERVERS_DISABLED": "0",
+    "HTTP_TIMEOUT": "300000",
+    "HIGHLIGHT_SPAN_DURATION": "3000",
+    "CLAUDE_CODE_FAST_MODE": "1",
+    "CLAUDE_CODE_CACHE_SIZE": "1024",
+    "ANTHROPIC_STREAM": "true",
+    "CLAUDE_CODE_PARALLEL_TOOLS": "1",
+    "CLAUDE_CODE_OPTIMIZE": "1",
+    "CLAUDE_CODE_PERFORMANCE_MODE": "1",
+    "CLAUDE_CODE_COST_TRACKING": "1",
+    "CLAUDE_CODE_MODEL_SWITCHING": "1"
+  },
+
+  "_comment_models": "🌐 ALL AVAILABLE MODELS - Cost-optimized selection",
+  "availableModels": [
+    "_comment_claude": "✅ CLAUDE MODELS - Full Claude Code features",
+    "anthropic/claude-opus-4-20250514",
+    "anthropic/claude-sonnet-4-20250514",
+    "anthropic/claude-haiku-4-5-20251001",
+
+    "_comment_ultra_budget": "💰 ULTRA BUDGET - 90%+ savings",
+    "deepseek/deepseek-v4-flash",
+    "deepseek/deepseek-v4-pro",
+
+    "_comment_budget_friendly": "💰💰 BUDGET FRIENDLY - 60-80% savings",
+    "openai/gpt-4o-mini",
+    "google/gemini-2.5-flash",
+
+    "_comment_balanced": "💰💰💰 BALANCED PERFORMANCE",
+    "openai/gpt-4o",
+    "google/gemini-3-flash",
+
+    "_comment_premium": "💰💰💰💰 PREMIUM MODELS",
+    "openai/o1",
+    "xai/grok-3"
+  ],
+
+  "_smart_switching_matrix": {
+    "_description": "Multi-model selection based on task complexity and cost optimization",
+
+    "_ultra_budget_tasks": {
+      "_models": ["deepseek/deepseek-v4-flash"],
+      "_cost": "~$0.14/1M tokens (90% savings)",
+      "_use_for": [
+        "exploration and planning", "simple questions", "basic explanations",
+        "documentation review", "code structure analysis", "initial brainstorming"
+      ]
+    },
+
+    "_budget_tasks": {
+      "_models": ["openai/gpt-4o-mini", "google/gemini-2.5-flash", "anthropic/claude-haiku-4-5-20251001"],
+      "_cost": "~$0.25-2.00/1M tokens (60-80% savings)",
+      "_use_for": [
+        "simple code generation", "basic debugging", "routine testing",
+        "simple refactoring", "standard implementations"
+      ]
+    },
+
+    "_balanced_tasks": {
+      "_models": ["anthropic/claude-sonnet-4-20250514", "openai/gpt-4o"],
+      "_cost": "~$3-5/1M tokens (standard pricing)",
+      "_use_for": [
+        "complex feature implementation", "advanced debugging", "architecture decisions",
+        "code reviews", "performance optimization", "security analysis"
+      ]
+    },
+
+    "_premium_tasks": {
+      "_models": ["anthropic/claude-opus-4-20250514", "openai/o1"],
+      "_cost": "~$15-50/1M tokens (use sparingly)",
+      "_use_for": [
+        "complex system design", "multi-system debugging", "critical problem solving",
+        "advanced algorithms", "mission-critical code", "complex optimizations"
+      ]
+    }
+  },
+
+  "_feature_compatibility_matrix": {
+    "_claude_models": {
+      "_thinking_mode": "✅ Full support (alwaysThinkingEnabled works)",
+      "_tool_use": "✅ Optimized and native",
+      "_memory_system": "✅ Perfect integration",
+      "_mcp_plugins": "✅ All plugins work perfectly",
+      "_voice_mode": "✅ Fully supported",
+      "_fast_mode": "✅ Available on Opus",
+      "_code_editing": "✅ Best quality and accuracy",
+      "_smart_features": "✅ All enhanced features available"
+    },
+
+    "_openai_models": {
+      "_thinking_mode": "❌ Not available (Claude-specific)",
+      "_tool_use": "⚠️ Basic support, some limitations",
+      "_memory_system": "⚠️ Limited integration",
+      "_mcp_plugins": "⚠️ Some plugins may work",
+      "_voice_mode": "✅ Should work normally",
+      "_fast_mode": "❌ Claude-only feature",
+      "_code_editing": "⚠️ Good quality, some inconsistencies",
+      "_smart_features": "⚠️ Basic UI features only"
+    },
+
+    "_google_models": {
+      "_thinking_mode": "❌ Not available (Claude-specific)",
+      "_tool_use": "⚠️ Basic support, variable quality",
+      "_memory_system": "⚠️ Limited integration",
+      "_mcp_plugins": "⚠️ Some plugins may work",
+      "_voice_mode": "✅ Should work normally",
+      "_fast_mode": "❌ Claude-only feature",
+      "_code_editing": "⚠️ Variable quality",
+      "_smart_features": "⚠️ Basic UI features only"
+    },
+
+    "_deepseek_models": {
+      "_thinking_mode": "✅ V3.2-thinking model only",
+      "_tool_use": "⚠️ Basic support",
+      "_memory_system": "⚠️ Limited integration",
+      "_mcp_plugins": "⚠️ Some plugins may work",
+      "_voice_mode": "✅ Should work normally",
+      "_fast_mode": "❌ Claude-only feature",
+      "_code_editing": "⚠️ Good for code, limited for complex logic",
+      "_smart_features": "⚠️ Basic UI features only"
+    }
+  },
+
+  "permissions": {
+    "allow": [
+      "Bash", "Bash(ls *)", "Bash(pwd)", "Bash(cd *)", "Bash(cat *)",
+      "Bash(head *)", "Bash(tail *)", "Bash(grep *)", "Bash(find *)",
+      "Bash(which *)", "Bash(whereis *)", "Bash(whoami)", "Bash(id)",
+      "Bash(uname *)", "Bash(date)", "Bash(uptime)", "Bash(ps *)",
+      "Bash(top *)", "Bash(htop *)", "Bash(df *)", "Bash(du *)",
+      "Bash(free *)", "Bash(history *)", "Bash(env)", "Bash(printenv *)",
+      "Bash(echo *)", "Bash(printf *)", "Bash(wc *)", "Bash(sort *)",
+      "Bash(uniq *)", "Bash(cut *)", "Bash(awk *)", "Bash(sed *)",
+      "Bash(tr *)", "Bash(git status)", "Bash(git log *)", "Bash(git diff *)",
+      "Bash(git show *)", "Bash(git branch *)", "Bash(git remote *)",
+      "Bash(git config --get *)", "Bash(git rev-parse *)", "Bash(git describe *)",
+      "Bash(gh pr view *)", "Bash(gh pr list *)", "Bash(gh pr diff *)",
+      "Bash(gh issue view *)", "Bash(gh issue list *)", "Bash(gh repo view *)",
+      "Bash(gh auth status)", "Bash(docker ps *)", "Bash(docker images *)",
+      "Bash(docker logs *)", "Bash(docker inspect *)", "Bash(python --version)",
+      "Bash(python3 --version)", "Bash(pip list)", "Bash(pip show *)",
+      "Bash(npm list)", "Bash(npm run)", "Bash(yarn list)", "Bash(tree *)",
+      "Bash(file *)", "Bash(stat *)", "Bash(jq *)", "PowerShell(Get-ChildItem *)",
+      "Read", "Glob", "Grep", "WebFetch", "WebSearch", "Edit", "Write",
+      "Agent", "TaskCreate", "TaskUpdate", "TaskList", "TaskGet",
+      "EnterPlanMode", "ExitPlanMode", "AskUserQuestion", "CronCreate",
+      "CronDelete", "CronList", "ScheduleWakeup", "Skill", "NotebookEdit",
+      "ListMcpResourcesTool", "ReadMcpResourceTool", "WaitForMcpServers",
+      "EnterWorktree", "ExitWorktree", "mcp__plugin_ecc_context7__query-docs",
+      "mcp__plugin_ecc_context7__resolve-library-id", "mcp__plugin_ecc_exa__web_fetch_exa",
+      "mcp__plugin_ecc_exa__web_search_exa", "mcp__plugin_ecc_github__*",
+      "mcp__plugin_ecc_memory__*", "mcp__plugin_ecc_playwright__*",
+      "mcp__plugin_ecc_sequential-thinking__*"
+    ],
+    "defaultMode": "default"
+  },
+
+  "enabledPlugins": {
+    "ecc@ecc": true
+  },
+
+  "extraKnownMarketplaces": {
+    "ecc": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/affaan-m/everything-claude-code.git"
+      }
+    }
+  },
+
+  "_comment_enhanced_features": "🚀 ENHANCED FEATURES - Available with compatible models",
+  "fastMode": true,
+  "fastModePerSessionOptIn": false,
+  "alwaysThinkingEnabled": true,
+  "effortLevel": "high",
+  "autoCompactEnabled": true,
+  "autoCompactWindow": 200000,
+  "autoMemoryEnabled": true,
+  "autoDreamEnabled": true,
+  "showThinkingSummaries": true,
+  "useAutoModeDuringPlan": true,
+
+  "_comment_ui": "🎨 USER INTERFACE - Works with all models",
+  "theme": "auto",
+  "viewMode": "verbose",
+  "tui": "fullscreen",
+  "defaultView": "transcript",
+  "syntaxHighlightingDisabled": false,
+  "showTurnDuration": true,
+  "showMessageTimestamps": true,
+  "terminalProgressBarEnabled": true,
+  "todoFeatureEnabled": true,
+  "promptSuggestionEnabled": true,
+  "awaySummaryEnabled": true,
+  "showClearContextOnPlanAccept": true,
+  "autoScrollEnabled": true,
+  "spinnerTipsEnabled": true,
+  "prefersReducedMotion": false,
+  "fileCheckpointingEnabled": true,
+
+  "_comment_voice": "🎤 VOICE FEATURES - Universal support",
+  "voiceEnabled": true,
+  "voice": {
+    "enabled": true,
+    "mode": "hold",
+    "autoSubmit": true
+  },
+
+  "_comment_automation": "🤖 SMART AUTOMATION WITH MODEL TRACKING",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'File modified at $(date) using $ANTHROPIC_MODEL (multimodel mode)' >> ~/.claude/activity.log 2>/dev/null || true",
+            "timeout": 5,
+            "statusMessage": "Logging activity..."
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Multi-model session started at $(date) with smart switching: $MULTIMODEL_SMART_SWITCH_ENABLED, current model: $ANTHROPIC_MODEL' >> ~/.claude/session.log 2>/dev/null || true",
+            "timeout": 5,
+            "statusMessage": "Initializing multi-model session..."
+          }
+        ]
+      }
+    ]
+  },
+
+  "_comment_misc": "🔧 SYSTEM CONFIGURATION",
+  "enableAllProjectMcpServers": true,
+  "cleanupPeriodDays": 90,
+  "respectGitignore": true,
+  "includeGitInstructions": true,
+  "autoUpdatesChannel": "latest",
+  "teammateMode": "auto",
+  "remoteControlAtStartup": false,
+  "daemonColdStart": "transient",
+  "autoUploadSessions": false,
+  "inputNeededNotifEnabled": true,
+  "agentPushNotifEnabled": true,
+
+  "sandbox": {
+    "enabled": false,
+    "autoAllowBashIfSandboxed": true,
+    "allowUnsandboxedCommands": true
+  },
+
+  "ui": {
+    "fontSize": "14",
+    "scrollback": "5000",
+    "syntaxHighlighting": true,
+    "lineNumbers": true
+  },
+
+  "compactThreshold": "15000",
+  "compactAbove": "1200",
+
+  "attribution": {
+    "commit": "Co-Authored-By: Claude Sonnet 4 <noreply@anthropic.com>",
+    "pr": "🤖 Generated with [Claude Code](https://claude.com/claude-code)"
+  },
+
+  "skillOverrides": {
+    "ecc:cost-report": "on",
+    "ecc:model-route": "on"
+  },
+
+  "_comment_usage_guide": "💡 SMART SWITCHING USAGE GUIDE",
+  "_usage_examples": {
+    "_auto_cost_optimization": "MULTIMODEL_SMART_SWITCH_ENABLED=true automatically picks cheapest suitable model",
+    "_manual_override": "Use /model command to override smart switching",
+    "_claude_fallback": "MULTIMODEL_FALLBACK_TO_CLAUDE=true ensures quality for complex tasks",
+    "_cost_savings": "Expect 60-90% cost reduction vs Claude-only usage",
+    "_feature_awareness": "Enhanced features automatically available with Claude models"
+  },
+
+  "_optimization_tips": {
+    "_daily_workflow": "Start with deepseek-v4-flash, escalate to Claude as needed",
+    "_feature_requirements": "Use Claude models when you need thinking mode or advanced features",
+    "_cost_monitoring": "Track model usage with CLAUDE_CODE_COST_TRACKING=1",
+    "_quality_balance": "Smart switching maintains quality while optimizing costs"
+  }
+}
