@@ -10,7 +10,7 @@
 
 [![OS Support](https://img.shields.io/badge/OS-Windows%20%7C%20macOS%20%7C%20Linux-blue.svg)](https://github.com/nazmussaqibpiash/claude-multimodel-setup)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Compatible-green.svg)](https://claude.com/code)
-[![Test Status](https://github.com/nazmussaqibpiash/claude-multimodel-setup/workflows/Test%20Suite/badge.svg)](https://github.com/nazmussaqibpiash/claude-multimodel-setup/actions)
+[![Test Status](https://github.com/nazmussaqibpiash/claude-multimodel-setup/actions/workflows/test.yml/badge.svg)](https://github.com/nazmussaqibpiash/claude-multimodel-setup/actions/workflows/test.yml)
 
 [![GitHub issues](https://img.shields.io/github/issues/nazmussaqibpiash/claude-multimodel-setup.svg)](https://github.com/nazmussaqibpiash/claude-multimodel-setup/issues)
 [![GitHub pull requests](https://img.shields.io/github/issues-pr/nazmussaqibpiash/claude-multimodel-setup.svg)](https://github.com/nazmussaqibpiash/claude-multimodel-setup/pulls)
@@ -424,16 +424,16 @@ We welcome contributions from the community! Here's how you can help:
 
 <div align="center">
 
-[![Discord](https://img.shields.io/discord/1234567890?color=7289da&label=Discord&logo=discord&logoColor=white)](https://discord.gg/claude-code)
 [![GitHub Discussions](https://img.shields.io/github/discussions/nazmussaqibpiash/claude-multimodel-setup)](https://github.com/nazmussaqibpiash/claude-multimodel-setup/discussions)
 [![Twitter Follow](https://img.shields.io/twitter/follow/Piash_EEE?style=social)](https://twitter.com/Piash_EEE)
+<!-- [![Discord](https://img.shields.io/discord/YOUR_DISCORD_SERVER_ID?color=7289da&label=Discord&logo=discord&logoColor=white)](https://discord.gg/YOUR_INVITE_CODE) -->
 
 </div>
 
 - 💬 **Questions?** Use [GitHub Discussions](https://github.com/nazmussaqibpiash/claude-multimodel-setup/discussions)
 - 🐛 **Issues?** Create an [Issue](https://github.com/nazmussaqibpiash/claude-multimodel-setup/issues)
-- 🔥 **Chat with us!** Join our [Discord](https://discord.gg/claude-code)
 - 📧 **Email:** [hello@claude-multimodel.dev](mailto:hello@claude-multimodel.dev)
+<!-- - 🔥 **Chat with us!** Join our [Discord](https://discord.gg/YOUR_INVITE_CODE) -->
 
 ---
 
@@ -470,6 +470,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Made with ❤️ for the Claude Code community**
 
-[![Star History Chart](https://api.star-history.com/svg?repos=nazmussaqibpiash/claude-multimodel-setup&type=Date)](https://star-history.com/#nazmussaqibpiash/claude-multimodel-setup&Date)
+<!-- Star History Chart will appear here once the repository gains more stars -->
+<!-- [![Star History Chart](https://api.star-history.com/svg?repos=nazmussaqibpiash/claude-multimodel-setup&type=Date)](https://star-history.com/#nazmussaqibpiash/claude-multimodel-setup&Date) -->
 
 </div>
