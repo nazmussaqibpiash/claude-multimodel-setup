@@ -51,20 +51,20 @@ jobs:
         ### 🛠️ Installation
         \`\`\`bash
         # One-command installation
-        curl -sSL https://raw.githubusercontent.com/nazmus-space/claude-multimodel-setup/main/install.sh | bash
+        curl -sSL https://raw.githubusercontent.com/nazmussaqibpiash/claude-multimodel-setup/main/install.sh | bash
 
         # Or clone and setup
-        git clone https://github.com/nazmus-space/claude-multimodel-setup.git
+        git clone https://github.com/nazmussaqibpiash/claude-multimodel-setup.git
         cd claude-multimodel-setup
         ./setup.sh
         \`\`\`
 
         ### 📚 Documentation
-        - [Setup Guide](https://github.com/nazmus-space/claude-multimodel-setup/blob/main/SETUP_GUIDE.md)
-        - [Cost Optimization](https://github.com/nazmus-space/claude-multimodel-setup/blob/main/docs/COST_OPTIMIZATION.md)
-        - [Contributing](https://github.com/nazmus-space/claude-multimodel-setup/blob/main/CONTRIBUTING.md)
+        - [Setup Guide](https://github.com/nazmussaqibpiash/claude-multimodel-setup/blob/main/SETUP_GUIDE.md)
+        - [Cost Optimization](https://github.com/nazmussaqibpiash/claude-multimodel-setup/blob/main/docs/COST_OPTIMIZATION.md)
+        - [Contributing](https://github.com/nazmussaqibpiash/claude-multimodel-setup/blob/main/CONTRIBUTING.md)
 
-        **Full Changelog**: https://github.com/nazmus-space/claude-multimodel-setup/compare/${PREV_TAG}...${GITHUB_REF#refs/tags/}"
+        **Full Changelog**: https://github.com/nazmussaqibpiash/claude-multimodel-setup/compare/${PREV_TAG}...${GITHUB_REF#refs/tags/}"
 
         echo "changelog<<EOF" >> $GITHUB_OUTPUT
         echo "$CHANGELOG" >> $GITHUB_OUTPUT

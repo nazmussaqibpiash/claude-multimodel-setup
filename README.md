@@ -4,17 +4,17 @@
 
 **The ultimate cross-platform toolkit for cost-effective AI model switching in Claude Code**
 
-[![GitHub release](https://img.shields.io/github/release/nazmus-space/claude-multimodel-setup.svg)](https://github.com/nazmus-space/claude-multimodel-setup/releases)
-[![GitHub stars](https://img.shields.io/github/stars/nazmus-space/claude-multimodel-setup.svg?style=social&label=Star)](https://github.com/nazmus-space/claude-multimodel-setup)
+[![GitHub release](https://img.shields.io/github/release/nazmussaqibpiash/claude-multimodel-setup.svg)](https://github.com/nazmussaqibpiash/claude-multimodel-setup/releases)
+[![GitHub stars](https://img.shields.io/github/stars/nazmussaqibpiash/claude-multimodel-setup.svg?style=social&label=Star)](https://github.com/nazmussaqibpiash/claude-multimodel-setup)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-[![OS Support](https://img.shields.io/badge/OS-Windows%20%7C%20macOS%20%7C%20Linux-blue.svg)](https://github.com/nazmus-space/claude-multimodel-setup)
+[![OS Support](https://img.shields.io/badge/OS-Windows%20%7C%20macOS%20%7C%20Linux-blue.svg)](https://github.com/nazmussaqibpiash/claude-multimodel-setup)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Compatible-green.svg)](https://claude.com/code)
-[![Test Status](https://github.com/nazmus-space/claude-multimodel-setup/workflows/Test%20Suite/badge.svg)](https://github.com/nazmus-space/claude-multimodel-setup/actions)
+[![Test Status](https://github.com/nazmussaqibpiash/claude-multimodel-setup/workflows/Test%20Suite/badge.svg)](https://github.com/nazmussaqibpiash/claude-multimodel-setup/actions)
 
-[![GitHub issues](https://img.shields.io/github/issues/nazmus-space/claude-multimodel-setup.svg)](https://github.com/nazmus-space/claude-multimodel-setup/issues)
-[![GitHub pull requests](https://img.shields.io/github/issues-pr/nazmus-space/claude-multimodel-setup.svg)](https://github.com/nazmus-space/claude-multimodel-setup/pulls)
-[![GitHub contributors](https://img.shields.io/github/contributors/nazmus-space/claude-multimodel-setup.svg)](https://github.com/nazmus-space/claude-multimodel-setup/graphs/contributors)
+[![GitHub issues](https://img.shields.io/github/issues/nazmussaqibpiash/claude-multimodel-setup.svg)](https://github.com/nazmussaqibpiash/claude-multimodel-setup/issues)
+[![GitHub pull requests](https://img.shields.io/github/issues-pr/nazmussaqibpiash/claude-multimodel-setup.svg)](https://github.com/nazmussaqibpiash/claude-multimodel-setup/pulls)
+[![GitHub contributors](https://img.shields.io/github/contributors/nazmussaqibpiash/claude-multimodel-setup.svg)](https://github.com/nazmussaqibpiash/claude-multimodel-setup/graphs/contributors)
 
 💰 **Save up to 90% on AI costs** | 🧠 **Smart switching** | 🌍 **Cross-platform**
 
@@ -77,10 +77,10 @@
 
 ```bash
 # Install on Linux/macOS
-curl -sSL https://raw.githubusercontent.com/nazmus-space/claude-multimodel-setup/main/install.sh | bash
+curl -sSL https://raw.githubusercontent.com/nazmussaqibpiash/claude-multimodel-setup/main/install.sh | bash
 
 # Install on Windows (PowerShell)
-iwr -useb https://raw.githubusercontent.com/nazmus-space/claude-multimodel-setup/main/install.ps1 | iex
+iwr -useb https://raw.githubusercontent.com/nazmussaqibpiash/claude-multimodel-setup/main/install.ps1 | iex
 ```
 
 ### **📦 Manual Installation**
@@ -90,7 +90,7 @@ iwr -useb https://raw.githubusercontent.com/nazmus-space/claude-multimodel-setup
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/nazmus-space/claude-multimodel-setup.git
+git clone https://github.com/nazmussaqibpiash/claude-multimodel-setup.git
 cd claude-multimodel-setup
 
 # 2. Run interactive setup
@@ -269,6 +269,134 @@ claude-multimodel-setup/
 
 ---
 
+## ❓ **Frequently Asked Questions**
+
+### General Questions
+
+<details>
+<summary><b>What is Claude Multi-Model Setup?</b></summary>
+
+It's a cost-optimization toolkit that enables smart model switching in Claude Code, allowing you to use cheaper models for simple tasks and premium models only when needed. Save up to 90% on AI costs!
+</details>
+
+<details>
+<summary><b>Do I need to modify Claude Code itself?</b></summary>
+
+No! This setup only modifies your settings.json configuration file. Claude Code remains untouched and can be restored to defaults anytime.
+</details>
+
+<details>
+<summary><b>Is this official from Anthropic?</b></summary>
+
+No, this is a community project that uses Claude Code's built-in configuration options to enable multi-model support through Vercel AI Gateway.
+</details>
+
+### Setup Questions
+
+<details>
+<summary><b>Which configuration should I choose?</b></summary>
+
+- **Claude Enhanced**: If you want to stay within Claude models only (Haiku/Sonnet/Opus) with smart switching
+- **Multi-Model**: If you want maximum cost savings using DeepSeek, GPT-4o-mini, Gemini Flash, etc.
+</details>
+
+<details>
+<summary><b>How do I get a Vercel API key?</b></summary>
+
+1. Sign up at [vercel.com](https://vercel.com) (free)
+2. Go to Account Settings → Tokens
+3. Create a new token
+4. Copy and add to your settings.json
+</details>
+
+<details>
+<summary><b>Can I switch between configurations?</b></summary>
+
+Yes! Use the provided scripts:
+- `claude-default` - Back to Claude Sonnet
+- `claude-budget` - Switch to DeepSeek (cheapest)
+- `claude-gpt` - Switch to GPT-4o-mini
+- `claude-max` - Switch to Claude Opus
+</details>
+
+### Cost Questions
+
+<details>
+<summary><b>How much can I really save?</b></summary>
+
+Real-world savings depend on usage:
+- **DeepSeek R1**: 45% cheaper than Claude Haiku
+- **GPT-4o-mini**: 40% cheaper than Claude Haiku  
+- **Gemini Flash**: 92.5% cheaper than Claude Haiku
+
+For typical development work, expect 60-90% cost reduction!
+</details>
+
+<details>
+<summary><b>Do I pay Vercel for API usage?</b></summary>
+
+No, Vercel AI Gateway is free. You only pay the underlying model providers (OpenAI, Google, etc.) for actual usage.
+</details>
+
+### Technical Questions
+
+<details>
+<summary><b>Will all Claude features work with other models?</b></summary>
+
+Most features work, but some Claude-specific features may not:
+- ✅ Basic chat, code generation, explanations
+- ⚠️ Claude Artifacts (limited support)
+- ❌ Claude-specific thinking modes
+</details>
+
+<details>
+<summary><b>Can I add custom models?</b></summary>
+
+Yes! Edit the `availableModels` array in settings.json to add any model supported by Vercel AI Gateway.
+</details>
+
+<details>
+<summary><b>How do I uninstall?</b></summary>
+
+Simply restore your original settings.json or delete the custom scripts from ~/.claude directory. No other cleanup needed!
+</details>
+
+### Troubleshooting
+
+<details>
+<summary><b>Models not showing up in /model command</b></summary>
+
+Make sure:
+1. You've restarted Claude Code after setup
+2. Your Vercel API key is correctly set
+3. The model IDs include provider prefix (e.g., "openai/gpt-4o-mini")
+</details>
+
+<details>
+<summary><b>Getting authentication errors</b></summary>
+
+1. Verify your Vercel API key is correct
+2. Check if you've hit rate limits
+3. Ensure your API keys for other providers are valid
+</details>
+
+<details>
+<summary><b>Scripts not working on Windows</b></summary>
+
+Make sure to:
+1. Run PowerShell as Administrator
+2. Enable script execution: `Set-ExecutionPolicy RemoteSigned`
+3. Use the .bat versions for Command Prompt
+</details>
+
+### 🆘 Still need help?
+
+- 💬 Ask in [Discussions](https://github.com/nazmussaqibpiash/claude-multimodel-setup/discussions)
+- 🐛 Report bugs in [Issues](https://github.com/nazmussaqibpiash/claude-multimodel-setup/issues)
+- 📧 Contact: support@claude-multimodel.dev
+
+---
+
 ## 🤝 **Contributing**
 
 We welcome contributions from the community! Here's how you can help:
@@ -277,8 +405,8 @@ We welcome contributions from the community! Here's how you can help:
 
 | 🎯 Way to Help | 📝 Description |
 |---------------|----------------|
-| 🐛 [Report Bugs](https://github.com/nazmus-space/claude-multimodel-setup/issues/new?template=bug_report.md) | Found an issue? Let us know! |
-| ✨ [Request Features](https://github.com/nazmus-space/claude-multimodel-setup/issues/new?template=feature_request.md) | Ideas for improvements? |
+| 🐛 [Report Bugs](https://github.com/nazmussaqibpiash/claude-multimodel-setup/issues/new?template=bug_report.md) | Found an issue? Let us know! |
+| ✨ [Request Features](https://github.com/nazmussaqibpiash/claude-multimodel-setup/issues/new?template=feature_request.md) | Ideas for improvements? |
 | 📖 [Improve Docs](CONTRIBUTING.md) | Help make docs clearer |
 | 🔧 [Add Models](CONTRIBUTING.md) | Support new AI providers |
 
@@ -286,8 +414,8 @@ We welcome contributions from the community! Here's how you can help:
 
 ### **🌟 Contributors**
 
-<a href="https://github.com/nazmus-space/claude-multimodel-setup/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=nazmus-space/claude-multimodel-setup" />
+<a href="https://github.com/nazmussaqibpiash/claude-multimodel-setup/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=nazmussaqibpiash/claude-multimodel-setup" />
 </a>
 
 ---
@@ -297,13 +425,13 @@ We welcome contributions from the community! Here's how you can help:
 <div align="center">
 
 [![Discord](https://img.shields.io/discord/1234567890?color=7289da&label=Discord&logo=discord&logoColor=white)](https://discord.gg/claude-code)
-[![GitHub Discussions](https://img.shields.io/github/discussions/nazmus-space/claude-multimodel-setup)](https://github.com/nazmus-space/claude-multimodel-setup/discussions)
-[![Twitter Follow](https://img.shields.io/twitter/follow/nazmusspace?style=social)](https://twitter.com/nazmusspace)
+[![GitHub Discussions](https://img.shields.io/github/discussions/nazmussaqibpiash/claude-multimodel-setup)](https://github.com/nazmussaqibpiash/claude-multimodel-setup/discussions)
+[![Twitter Follow](https://img.shields.io/twitter/follow/Piash_EEE?style=social)](https://twitter.com/Piash_EEE)
 
 </div>
 
-- 💬 **Questions?** Use [GitHub Discussions](https://github.com/nazmus-space/claude-multimodel-setup/discussions)
-- 🐛 **Issues?** Create an [Issue](https://github.com/nazmus-space/claude-multimodel-setup/issues)
+- 💬 **Questions?** Use [GitHub Discussions](https://github.com/nazmussaqibpiash/claude-multimodel-setup/discussions)
+- 🐛 **Issues?** Create an [Issue](https://github.com/nazmussaqibpiash/claude-multimodel-setup/issues)
 - 🔥 **Chat with us!** Join our [Discord](https://discord.gg/claude-code)
 - 📧 **Email:** [hello@claude-multimodel.dev](mailto:hello@claude-multimodel.dev)
 
@@ -313,9 +441,9 @@ We welcome contributions from the community! Here's how you can help:
 
 <div align="center">
 
-![GitHub commit activity](https://img.shields.io/github/commit-activity/m/nazmus-space/claude-multimodel-setup)
-![GitHub last commit](https://img.shields.io/github/last-commit/nazmus-space/claude-multimodel-setup)
-![GitHub code size](https://img.shields.io/github/languages/code-size/nazmus-space/claude-multimodel-setup)
+![GitHub commit activity](https://img.shields.io/github/commit-activity/m/nazmussaqibpiash/claude-multimodel-setup)
+![GitHub last commit](https://img.shields.io/github/last-commit/nazmussaqibpiash/claude-multimodel-setup)
+![GitHub code size](https://img.shields.io/github/languages/code-size/nazmussaqibpiash/claude-multimodel-setup)
 
 </div>
 
@@ -332,7 +460,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [Claude Code](https://claude.com/code) by Anthropic - The amazing CLI that makes this possible
 - [Vercel AI Gateway](https://vercel.com) - Multi-provider model access
 - [Everything Claude Code](https://github.com/affaan-m/everything-claude-code) - Community inspiration
-- Our amazing [contributors](https://github.com/nazmus-space/claude-multimodel-setup/graphs/contributors) - Thank you!
+- Our amazing [contributors](https://github.com/nazmussaqibpiash/claude-multimodel-setup/graphs/contributors) - Thank you!
 
 ---
 
@@ -342,6 +470,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Made with ❤️ for the Claude Code community**
 
-[![Star History Chart](https://api.star-history.com/svg?repos=nazmus-space/claude-multimodel-setup&type=Date)](https://star-history.com/#nazmus-space/claude-multimodel-setup&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=nazmussaqibpiash/claude-multimodel-setup&type=Date)](https://star-history.com/#nazmussaqibpiash/claude-multimodel-setup&Date)
 
 </div>

@@ -32,7 +32,7 @@ We will respond within 48 hours and work with you to address the issue.
 
 ### **Secure Installation**
 1. Always verify the source before running installation scripts
-2. Check the repository URL is correct: `nazmus-space/claude-multimodel-setup`
+2. Check the repository URL is correct: `nazmussaqibpiash/claude-multimodel-setup`
 3. Review scripts before execution
 4. Use official releases when possible
 

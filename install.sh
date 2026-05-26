@@ -13,8 +13,8 @@ CYAN='\033[0;36m'
 NC='\033[0m'
 
 # Configuration
-REPO_URL="https://github.com/nazmus-space/claude-multimodel-setup"
-RAW_URL="https://raw.githubusercontent.com/nazmus-space/claude-multimodel-setup/main"
+REPO_URL="https://github.com/nazmussaqibpiash/claude-multimodel-setup"
+RAW_URL="https://raw.githubusercontent.com/nazmussaqibpiash/claude-multimodel-setup/main"
 CLAUDE_DIR="$HOME/.claude"
 TEMP_DIR="/tmp/claude-multimodel-setup"
 

@@ -5,7 +5,7 @@
 
 set -e
 
-GITHUB_USER="nazmus-space"
+GITHUB_USER="nazmussaqibpiash"
 REPO_NAME="claude-multimodel-setup"
 REPO_DESCRIPTION="🚀 Cost-effective AI model switching toolkit for Claude Code - Save up to 90% on AI costs with smart model switching"
 
@@ -120,15 +120,15 @@ if [ "$USE_GH_CLI" = true ]; then
 
 ### 🔧 Installation
 \`\`\`bash
-curl -sSL https://raw.githubusercontent.com/nazmus-space/claude-multimodel-setup/main/install.sh | bash
+curl -sSL https://raw.githubusercontent.com/nazmussaqibpiash/claude-multimodel-setup/main/install.sh | bash
 \`\`\`
 
 ### 📚 Documentation
-- [Setup Guide](https://github.com/nazmus-space/claude-multimodel-setup/blob/main/SETUP_GUIDE.md)
-- [Cost Optimization](https://github.com/nazmus-space/claude-multimodel-setup/blob/main/docs/COST_OPTIMIZATION.md)
-- [Contributing](https://github.com/nazmus-space/claude-multimodel-setup/blob/main/CONTRIBUTING.md)
+- [Setup Guide](https://github.com/nazmussaqibpiash/claude-multimodel-setup/blob/main/SETUP_GUIDE.md)
+- [Cost Optimization](https://github.com/nazmussaqibpiash/claude-multimodel-setup/blob/main/docs/COST_OPTIMIZATION.md)
+- [Contributing](https://github.com/nazmussaqibpiash/claude-multimodel-setup/blob/main/CONTRIBUTING.md)
 
-**Full Changelog**: https://github.com/nazmus-space/claude-multimodel-setup/commits/v1.0.0" \
+**Full Changelog**: https://github.com/nazmussaqibpiash/claude-multimodel-setup/commits/v1.0.0" \
         --latest
 else
     echo "📝 Create release manually at:"

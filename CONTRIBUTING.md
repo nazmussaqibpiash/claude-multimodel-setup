@@ -5,12 +5,12 @@ Thank you for your interest in contributing! This project helps the Claude Code 
 ## 🎯 **How to Contribute**
 
 ### **🐛 Report Bugs**
-- Use the [Bug Report](https://github.com/nazmus-space/claude-multimodel-setup/issues/new?template=bug_report.md) template
+- Use the [Bug Report](https://github.com/nazmussaqibpiash/claude-multimodel-setup/issues/new?template=bug_report.md) template
 - Include your OS, Claude Code version, and error logs
 - Provide steps to reproduce the issue
 
 ### **✨ Suggest Features**
-- Use the [Feature Request](https://github.com/nazmus-space/claude-multimodel-setup/issues/new?template=feature_request.md) template
+- Use the [Feature Request](https://github.com/nazmussaqibpiash/claude-multimodel-setup/issues/new?template=feature_request.md) template
 - Explain the use case and expected behavior
 - Consider cost/complexity trade-offs
 
@@ -118,7 +118,7 @@ Contributors are recognized in:
 
 ## 📞 **Getting Help**
 
-- **Questions**: Use [GitHub Discussions](https://github.com/nazmus-space/claude-multimodel-setup/discussions)
+- **Questions**: Use [GitHub Discussions](https://github.com/nazmussaqibpiash/claude-multimodel-setup/discussions)
 - **Issues**: Create an issue with detailed information
 - **Discord**: Join our [Discord community](https://discord.gg/claude-code)
 - **Email**: Contact maintainers at [contribute@claude-multimodel.dev](mailto:contribute@claude-multimodel.dev)
